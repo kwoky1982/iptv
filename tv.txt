@@ -31,7 +31,7 @@ http://150.136.86.140/tv/cdn/viu.m3u8
 http://150.136.86.140/tv/cdn/viu6.m3u8
 
 #EXTINF:-1 group-title="香港" tvg-logo="https://news.now.com/revamp2014/images/logo.png",NowTV 新聞台
-http://150.136.86.140/tv/cdn/now.m3u8
+http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.m3u8
 
 #EXTINF:-1 group-title="香港" tvg-logo="https://news.now.com/revamp2014/images/logo.png",NowTV 財經台
 https://cdn.19891230.eu.org/hk/now-333/index.m3u8
