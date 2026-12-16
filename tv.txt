@@ -358,7 +358,6 @@ http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 
 #EXTINF:-1 group-title="US" tvg-logo="https://play-lh.googleusercontent.com/g7K2KCxcNoOV4bgerqP5yDmRpBImqMGcV99Zvd9vYOQ-v6zDj9f_gyU0EaE5OM2yBrU",AMC
-http://23.239.31.26:8989/amc/index.m3u8
 https://starlite.best/api/stream/hunt/hunt/livetv.epg/amc.eastern.us.m3u8
 
 #EXTINF:-1 group-title="US" tvg-logo="https://seeklogo.com/images/U/USA_Network-logo-F893F7DCC0-seeklogo.com.gif",USA Network
