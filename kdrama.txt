@@ -495,71 +495,71 @@ https://svip.ryplay14.com/20251226/13889_623b98b8/index.m3u8
 #EXTINF:-1 group-title="StrangThings_S05" tvg-logo="https://ps.ryzypics.com/upload/vod/20251127-1/654a423899d59976fa907779b89de1e6.webp",Ep08
 https://svip.ryplay14.com/20260101/13981_11ff2488/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep01
-https://svip.ryplay14.com/20250310/3969_4b358c98/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep01
+https://bfikuncdn.com/20221014/NM0hVO0T/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep02
-https://svip.ryplay14.com/20250310/3971_8291f2eb/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep02
+https://bfikuncdn.com/20221014/QtxJcfcX/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep03
-https://svip.ryplay14.com/20250310/3970_c6f6dbd9/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep03
+https://bfikuncdn.com/20221014/SXjwyOLY/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep04
-https://svip.ryplay14.com/20250310/3972_f67a1853/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep04
+https://bfikuncdn.com/20221014/8wAnba5o/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep05
-https://svip.ryplay14.com/20250310/3973_351f42a3/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep05
+https://bfikuncdn.com/20221014/txgu1Ovb/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep06
-https://svip.ryplay14.com/20250310/3974_05c927ae/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep06
+https://bfikuncdn.com/20221014/QtQBIVmE/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep07
-https://svip.ryplay14.com/20250310/3975_c84ae71f/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep07
+https://bfikuncdn.com/20221014/LXedkHIc/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep08
-https://svip.ryplay14.com/20250310/3976_e2e72f41/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep08
+https://bfikuncdn.com/20221014/O7EIEBZd/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep09
-https://svip.ryplay14.com/20250310/3977_9ac60a44/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep09
+https://bfikuncdn.com/20221014/HhpGLrNN/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep10
-https://svip.ryplay14.com/20250310/3978_cba3223f/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep10
+https://bfikuncdn.com/20221014/fuat9qAR/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep11
-https://svip.ryplay14.com/20250310/3979_44a76db5/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep11
+https://bfikuncdn.com/20221014/O6o4ilMc/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep12
-https://svip.ryplay14.com/20250310/3980_23cb9681/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep12
+https://bfikuncdn.com/20221014/75FKCzmp/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep13
-https://svip.ryplay14.com/20250310/3981_2242cd6e/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep13
+https://bfikuncdn.com/20221014/9WAIuWKq/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep14
-https://svip.ryplay14.com/20250310/3982_2b4b15ea/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep14
+https://bfikuncdn.com/20221014/9Lb5imbD/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep15
-https://svip.ryplay14.com/20250310/3983_2dc4b746/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep15
+https://bfikuncdn.com/20221014/QKsDGhGD/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep16
-https://svip.ryplay14.com/20250310/3984_51c17332/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep16
+https://bfikuncdn.com/20221014/89z6hjHl/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep17
-https://svip.ryplay14.com/20250310/3985_804176c4/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep17
+https://bfikuncdn.com/20221014/E0wVrzPH/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep18
-https://svip.ryplay14.com/20250310/3986_bb2d1258/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep18
+https://bfikuncdn.com/20221014/2dXTnsdp/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep19
-https://svip.ryplay14.com/20250310/3987_0e2b4b2c/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep19
+https://bfikuncdn.com/20221014/NQlgzvXE/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep20
-https://svip.ryplay14.com/20250310/3988_ef78a115/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep20
+https://bfikuncdn.com/20221014/4s8yhQa1/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep21
-https://svip.ryplay14.com/20250310/3989_624e4890/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep21
+https://bfikuncdn.com/20221014/YY5TY4IJ/index.m3u8
 
-#EXTINF:-1 group-title="Forever" tvg-logo="https://ps.ryzypics.com/upload/vod/20250310-1/3dcc129b72c75e9ebc5d8085c8bcb3a4.webp",Ep22
-https://svip.ryplay14.com/20250310/3990_6abebcf5/index.m3u8
+#EXTINF:-1 group-title="Forever" tvg-logo="https://ynztctv.com/upload/vod/20221016-23/75619ca2674f8b4b0df63c76f0bc3533.jpg",Ep22
+https://bfikuncdn.com/20221014/NnvgAN6f/index.m3u8
 
 
 #EXTINF:-1 group-title="Trauma_code" tvg-logo="https://ps.ryzypics.com/upload/vod/20250125-1/5ef9d464e81fec37fe7fe6c7a2c7ec52.webp",Ep01
