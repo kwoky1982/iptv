@@ -27,6 +27,12 @@ https://bfikuncdn.com/20261208/fPd7GGU0/index.m3u8
 #EXTINF:-1 group-title="Signal_S02" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261207-1/353b2096fef238aed228e138801c6e6c.webp",Ep03
 https://bfikuncdn.com/20261209/GwIcmBxq/index.m3u8
 
+#EXTINF:-1 group-title="Signal_S02" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261207-1/353b2096fef238aed228e138801c6e6c.webp",Ep04
+https://bfikuncdn.com/20261214/y12hSGHU/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S02" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261207-1/353b2096fef238aed228e138801c6e6c.webp",Ep05
+https://bfikuncdn.com/20261215/arYaQFKk/index.m3u8
+
 #EXTINF:-1 group-title="GTO_S02" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20260721-1/2d1c908efceb9dfc6944c0432d8e2073.webp",Ep01
 https://play.ly166.com:65/videos/20260721/6a5f4ff080eee9b9551f5add/ed71g5/index.m3u8
 
@@ -60,32 +66,29 @@ https://play.ly166.com:65/videos/20260922/6ab20a155c14f34ca51e3d2f/3948ec/index.
 #EXTINF:-1 group-title="GTO_S02" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20260721-1/2d1c908efceb9dfc6944c0432d8e2073.webp",Ep11
 https://play.ly166.com:65/videos/20260929/6abb4891339f684cac2c6fdb/e6d02g/index.m3u8
 
+#EXTINF:-1 group-title="Kill_S01" tvg-logo="https://ynztctv.com/upload/vod/20240301-11/4565a3db74e9ab47bfc1f245edc039aa.jpg",Ep01
+https://bfikuncdn.com/20240301/zNBmZleg/index.m3u8
 
+#EXTINF:-1 group-title="Kill_S01" tvg-logo="https://ynztctv.com/upload/vod/20240301-11/4565a3db74e9ab47bfc1f245edc039aa.jpg",Ep02
+https://bfikuncdn.com/20240301/EPQliio7/index.m3u8
 
-#EXTINF:-1 group-title="Vision Quest" tvg-logo="https://ynztctv.com/upload/vod/20261014-1/76fd2cb4cc4977efcd79df0bef755d3e.jpg",Ep01
-https://bfikuncdn.com/20261014/EazfI9cK/index.m3u8
+#EXTINF:-1 group-title="Kill_S01" tvg-logo="https://ynztctv.com/upload/vod/20240301-11/4565a3db74e9ab47bfc1f245edc039aa.jpg",Ep03
+https://bfikuncdn.com/20240301/CXd2q53p/index.m3u8
 
-#EXTINF:-1 group-title="Vision Quest" tvg-logo="https://ynztctv.com/upload/vod/20261014-1/76fd2cb4cc4977efcd79df0bef755d3e.jpg",Ep02
-https://bfikuncdn.com/20261014/2zac05Ez/index.m3u8
+#EXTINF:-1 group-title="Kill_S01" tvg-logo="https://ynztctv.com/upload/vod/20240301-11/4565a3db74e9ab47bfc1f245edc039aa.jpg",Ep04
+https://bfikuncdn.com/20240301/9ml5NPVy/index.m3u8
 
-#EXTINF:-1 group-title="Vision Quest" tvg-logo="https://ynztctv.com/upload/vod/20261014-1/76fd2cb4cc4977efcd79df0bef755d3e.jpg",Ep03
-https://bfikuncdn.com/20261021/lftEo5yn/index.m3u8
+#EXTINF:-1 group-title="Kill_S01" tvg-logo="https://ynztctv.com/upload/vod/20240301-11/4565a3db74e9ab47bfc1f245edc039aa.jpg",Ep05
+https://bfikuncdn.com/20240301/rBZFEcGX/index.m3u8
 
-#EXTINF:-1 group-title="Vision Quest" tvg-logo="https://ynztctv.com/upload/vod/20261014-1/76fd2cb4cc4977efcd79df0bef755d3e.jpg",Ep04
-https://bfikuncdn.com/20261021/3tHxJyaM/index.m3u8
+#EXTINF:-1 group-title="Kill_S01" tvg-logo="https://ynztctv.com/upload/vod/20240301-11/4565a3db74e9ab47bfc1f245edc039aa.jpg",Ep06
+https://bfikuncdn.com/20240301/1nvebTrJ/index.m3u8
 
-#EXTINF:-1 group-title="Vision Quest" tvg-logo="https://ynztctv.com/upload/vod/20261014-1/76fd2cb4cc4977efcd79df0bef755d3e.jpg",Ep05
-https://bfikuncdn.com/20261028/i3d2Cn2w/index.m3u8
+#EXTINF:-1 group-title="Kill_S01" tvg-logo="https://ynztctv.com/upload/vod/20240301-11/4565a3db74e9ab47bfc1f245edc039aa.jpg",Ep07
+https://bfikuncdn.com/20240301/llts9izx/index.m3u8
 
-#EXTINF:-1 group-title="Vision Quest" tvg-logo="https://ynztctv.com/upload/vod/20261014-1/76fd2cb4cc4977efcd79df0bef755d3e.jpg",Ep06
-https://bfikuncdn.com/20261028/X2fh8Q2P/index.m3u8
-
-#EXTINF:-1 group-title="Vision Quest" tvg-logo="https://ynztctv.com/upload/vod/20261014-1/76fd2cb4cc4977efcd79df0bef755d3e.jpg",Ep07
-https://bfikuncdn.com/20261104/sWiCi8Ut/index.m3u8
-
-#EXTINF:-1 group-title="Vision Quest" tvg-logo="https://ynztctv.com/upload/vod/20261014-1/76fd2cb4cc4977efcd79df0bef755d3e.jpg",Ep08
-https://bfikuncdn.com/20261111/AiqneRhw/index.m3u8
-
+#EXTINF:-1 group-title="Kill_S01" tvg-logo="https://ynztctv.com/upload/vod/20240301-11/4565a3db74e9ab47bfc1f245edc039aa.jpg",Ep08
+https://bfikuncdn.com/20240301/JCgw5Grd/index.m3u8
 
 
 #EXTINF:-1 group-title="Kill_S02" tvg-logo="https.py.wikimedia.org/wikipedia/zh/b/b7/A_Shop_For_Killers_2024_poster.png",Ep01
@@ -148,6 +151,55 @@ https://bfikuncdn.com/20260116/o3QMnsw1/index.m3u8
 
 #EXTINF:-1 group-title="愛情怎麼翻譯？" tvg-logo="https://ps.ryzypics.com/upload/vod/20260116-1/15283be77b4002a8743d44450929ef08.webp",Ep12
 https://bfikuncdn.com/20260116/HKMcTeE1/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep01
+https://bfikuncdn.com/20221026/t0mA9SlZ/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep02
+https://bfikuncdn.com/20221026/0pYnlMI1/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep03
+https://bfikuncdn.com/20221026/99AZKzni/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep04
+https://bfikuncdn.com/20221026/H1FcjoXY/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep05
+https://bfikuncdn.com/20221026/0owygMlU/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep06
+https://bfikuncdn.com/20221026/skoRac6o/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep07
+https://bfikuncdn.com/20221026/9wmoBT9w/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep08
+https://bfikuncdn.com/20221026/r5UpTUYQ/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep09
+https://bfikuncdn.com/20221026/IaqpwROz/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep10
+https://bfikuncdn.com/20221026/D8v1ryvo/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep11
+https://bfikuncdn.com/20221026/jIBj0SoC/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep12
+https://bfikuncdn.com/20221026/E2L68y1D/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep13
+https://bfikuncdn.com/20221026/yCki15fc/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep14
+https://bfikuncdn.com/20221026/zaxTvgRu/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep15
+https://bfikuncdn.com/20221026/BGwYc0aD/index.m3u8
+
+#EXTINF:-1 group-title="Signal_S01" tvg-logo="https://ynztctv.com/upload/vod/20221030-1/64a853023d9cee193d1434d4508c5ffa.webp",Ep16
+https://bfikuncdn.com/20221026/VcIS7mr3/index.m3u8
+
 
 #EXTINF:-1 group-title="淚之女王" tvg-logo="https://ps.ryzypics.com/upload/vod/20241027-1/6c73e81b8dc076bf56e07760d8142c38.webp",Ep01
 https://play.ly166.com:65/videos/20250705/6868fba180eee9b9556c3351/201c09/index.m3u8
