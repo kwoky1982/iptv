@@ -36,6 +36,9 @@ https://bfikuncdn.com/20261215/arYaQFKk/index.m3u8
 #EXTINF:-1 group-title="Signal_S02" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261207-1/353b2096fef238aed228e138801c6e6c.webp",Ep06
 https://bfikuncdn.com/20261221/fNxwz9fZ/index.m3u8
 
+#EXTINF:-1 group-title="Signal_S02" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261207-1/353b2096fef238aed228e138801c6e6c.webp",Ep07
+https://bfikuncdn.com/20261222/NsZtI7Fx/index.m3u8
+
 #EXTINF:-1 group-title="GTO_S02" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20260721-1/2d1c908efceb9dfc6944c0432d8e2073.webp",Ep01
 https://play.ly166.com:65/videos/20260721/6a5f4ff080eee9b9551f5add/ed71g5/index.m3u8
 
