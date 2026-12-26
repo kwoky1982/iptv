@@ -122,6 +122,73 @@ https://play.ly166.com:65/videos/20260812/6a7c542beab8874c97e1e56d/ag5b68/index.
 https://play.ly166.com:65/videos/20260812/6a7c5774339f684cac00d9ac/19f10a/index.m3u8
 
 
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep01
+https://bfikuncdn.com/20261211/E1rXDqsV/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep02
+https://bfikuncdn.com/20261211/q2HIlMTi/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep03
+https://bfikuncdn.com/20261211/iUAdI8TG/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep04
+https://bfikuncdn.com/20261211/ymngIAWt/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep05
+https://bfikuncdn.com/20261211/Tn3f6NlW/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep06
+https://bfikuncdn.com/20261212/qjFeR1w0/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep07
+https://bfikuncdn.com/20261211/avD21OVT/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep08
+https://bfikuncdn.com/20261211/RbuUbEFC/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep09
+https://bfikuncdn.com/20261218/tfgSp9av/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep10
+https://bfikuncdn.com/20261218/OcKW9Eyp/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep11
+https://bfikuncdn.com/20261218/rL4fou8K/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep12
+https://bfikuncdn.com/20261218/fLTu8yVT/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep13
+https://bfikuncdn.com/20261218/088Zh4Kq/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep14
+https://bfikuncdn.com/20261218/QktJOL9k/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep15
+https://bfikuncdn.com/20261218/l6I6axtF/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep16
+https://bfikuncdn.com/20261225/1VsyGPfe/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep17
+https://bfikuncdn.com/20261225/gt1LGUaI/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep18
+https://bfikuncdn.com/20261225/61nXkTQc/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep19
+https://bfikuncdn.com/20261225/35QPPmQ4/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep20
+https://bfikuncdn.com/20261225/tjvPm7p1/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep21
+https://bfikuncdn.com/20261225/IZQzMGRB/index.m3u8
+
+#EXTINF:-1 group-title="Tantara" tvg-logo="https://ynztctv.com/upload/vod/20261212-1/426a17be10ec622b6595244a43737465.webp",Ep22
+https://bfikuncdn.com/20261225/VRZSPLD8/index.m3u8
+
+
 #EXTINF:-1 group-title="愛情怎麼翻譯？" tvg-logo="https://ps.ryzypics.com/upload/vod/20260116-1/15283be77b4002a8743d44450929ef08.webp",Ep01
 https://bfikuncdn.com/20260116/ivpodcaD/index.m3u8
 
