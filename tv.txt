@@ -241,13 +241,13 @@ https://starlite.best/api/stream/hunt/hunt/livetv.epg/big.ten.network.us.m3u8
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 
 #EXTINF:-1 group-title="體育" tvg-logo="https://static.www.nfl.com/image/private/f_auto/league/ued3sskkptnlpeh0artu",NFL Network
-http://23.237.104.106:8080/USA_NFL_NETWORK/index.m3u8
+https://starlite.best/api/stream/hunt/hunt/livetv.epg/nfl.network.us.m3u8
 
 #EXTINF:-1 group-title="體育" tvg-logo="https://foxsports-wordpress-www-prsupports-prod.s3.amazonaws.com/uploads/sites/2/2016/12/FS1-1040x585-354x200.jpg",FS1
-http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/7322/index.m3u8
+https://starlite.best/api/stream/hunt/hunt/livetv.epg/fox.sports.1.us.m3u8
 
 #EXTINF:-1 group-title="體育" tvg-logo="https://foxsports-wordpress-www-prsupports-prod.s3.amazonaws.com/uploads/sites/2/2017/08/FS2-Logo_1040x585-354x200.jpg",FS2
-http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/7323/index.m3u8
+https://starlite.best/api/stream/hunt/hunt/livetv.epg/fox.sports.2.us.m3u8
 
 #EXTINF:-1 group-title="體育" tvg-logo="https://logos-world.net/wp-content/uploads/2022/11/SEC-Network-Symbol.png",SECN
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
