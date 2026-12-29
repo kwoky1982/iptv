@@ -13,7 +13,7 @@ http://150.136.86.140/tv/cdn6/tvb1.m3u8
 http://150.136.86.140/tv/cdn/tvbp.m3u8
 
 #EXTINF:-1 group-title="香港" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaDkOSPQ7sa7_z852cN9T0IfbsmRax_YQ7yw&usqp=CAU",無綫Live
-https://o11.163189.xyz/stream/tvb/fct4k/
+https://cdn3.indevs.in/stream/tvb/fct4k/
 
 #EXTINF:-1 group-title="香港" tvg-logo="http://res.fltaradio.com/upload/2018/12/TVB-News-Channel.jpg",無綫新聞台
 https://tvb.860775.xyz/C
