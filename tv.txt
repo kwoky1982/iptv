@@ -151,10 +151,10 @@ http://iptvpro.pw:35451/live/37988978/82558793/1397.m3u8
 http://iptvpro.pw:35451/live/37988978/82558793/1398.m3u8
 
 #EXTINF:-1 group-title="Tennis" tvg-logo="https://image.roku.com/developer_channels/prod/ce031a6dcde37961290d307f332be0bbf79add1b65ce32ba1dd32208d4a713b6.png",Tennis Channel+ 4
-http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/228/index.m3u8
+http://d029dcec.kazmazpaz.ru/iptv/RL8MVW8UX8NNXK/228/index.m3u8
 
 #EXTINF:-1 group-title="Tennis" tvg-logo="https://image.roku.com/developer_channels/prod/ce031a6dcde37961290d307f332be0bbf79add1b65ce32ba1dd32208d4a713b6.png",Tennis Channel+ 5
-http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/234/index.m3u8
+http://d029dcec.kazmazpaz.ru/iptv/RL8MVW8UX8NNXK/234/index.m3u8
 
 #EXTINF:-1 group-title="Tennis" tvg-logo="https://image.roku.com/developer_channels/prod/ce031a6dcde37961290d307f332be0bbf79add1b65ce32ba1dd32208d4a713b6.png",Tennis Channel+ 6
 http://iptvpro.pw:35451/live/37988978/82558793/1395.m3u8
@@ -259,7 +259,7 @@ http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 http://23.239.31.26:8989/accnetwork/index.m3u8
 
 #EXTINF:-1 group-title="體育" tvg-logo="https://img-284.media.info/i/bg/1/1514-1500468425.webp",Sky Sports F1
-http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/7342/index.m3u8
+http://d029dcec.kazmazpaz.ru/iptv/RL8MVW8UX8NNXK/7342/index.m3u8
 
 #EXTINF:-1 group-title="體育" tvg-logo="https://pbs.twimg.com/profile_images/968109823177900033/ksFigtou_400x400.jpg",CBSSportsHQ
 https://dai.google.com/linear/hls/event/9Lq0ERvoSR-z9AwvFS-xYA/master.m3u8?iu=/8264/vaw-can/desktop/cbsnews
